@@ -11,7 +11,7 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-16 items-center relative">
           <div className="relative">
             <div className="relative rounded-[2rem] overflow-hidden shadow-2xl">
-              <img alt="Aviation Training Institute in India providing practical aviation training in Gurgaon" className="w-full h-[520px] object-cover" src="https://fwstc.in/wp-content/uploads/2024/06/cheerful-young-girl-airline-worker-touching-captain-hat-smiling-while-standing-airfield.webp" />
+              <img alt="Aviation Training Institute in India providing practical aviation training in Gurgaon" className="w-full h-[520px] object-cover" src="/assets/cheerful-young-girl-airline-worker-touching-captain-hat-smiling-while-standing-airfield.webp" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
             </div>
             <div className="absolute -bottom-8 -right-4 sm:-right-8 bg-brand text-white rounded-3xl p-6 sm:p-7 shadow-2xl shadow-brand/40 float-y">
@@ -34,7 +34,7 @@ export default function About() {
             <p className="mt-6 text-lg leading-relaxed">Flywings brings together multiple specialised businesses serving the aviation and emerging technology sectors. With a shared commitment to professional standards, practical learning and innovation, we support aspiring professionals and industry partners through focused services across training, maintenance and drone technology.</p>
             <p className="mt-4 leading-relaxed"><strong>Flywings Simulator Training Centre</strong> delivers aviation and hospitality career training. <strong>Flywings MRO</strong> focuses on aircraft maintenance, repair and overhaul services. <strong>Flywings Drone Training Pvt Ltd</strong> supports drone pilot training and professional drone solutions. Together, our businesses reflect one vision: helping people and organisations build skills, capability and confidence for the future of aviation.</p>
             <div className="mt-6 inline-flex items-center rounded-2xl border border-slate-200 bg-white px-5 py-3 shadow-sm">
-              <img alt="Original Flywings company logo" className="w-52 max-w-full h-auto object-contain" src="/media/logo.png" />
+              <img alt="Original Flywings company logo" className="w-52 max-w-full h-auto object-contain" src="/assets/logo.png" />
             </div>
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               <div className="group p-5 rounded-2xl border border-slate-200 hover:border-brand/40 hover:shadow-xl hover:-translate-y-1 transition bg-white">
@@ -75,7 +75,7 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div className="relative max-w-lg mx-auto w-full">
             <div className="relative overflow-hidden rounded-[1.75rem] bg-white shadow-2xl">
-              <img alt="Rupal Sanjay Mandavia, Chairperson and Managing Director of FWSTC" className="w-full object-cover object-top max-h-[620px] min-h-[360px]" src="https://fwstc.in/wp-content/uploads/2024/06/rm.png" />
+              <img alt="Rupal Sanjay Mandavia, Chairperson and Managing Director of FWSTC" className="w-full object-cover object-top max-h-[620px] min-h-[360px]" src="/assets/rm.png" />
               <div className="px-6 py-5 sm:px-8">
                 <p className="font-display text-xl sm:text-2xl font-extrabold text-[#07152e]">Rupal Sanjay Mandavia</p>
                 <p className="mt-1 text-sm sm:text-base font-semibold text-[#e91d2a]">Chairperson & Managing Director</p>

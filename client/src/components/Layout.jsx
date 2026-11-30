@@ -83,7 +83,7 @@ export default function Layout() {
       <header className="sticky top-0 z-40 bg-white" id="header">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
           <Link className="flex items-center shrink-0" to="/">
-            <img alt="Flywings Simulators — official Flywings company logo" className="h-11 sm:h-12 w-auto object-contain" src="/media/logo.png" />
+            <img alt="Flywings Simulators — official Flywings company logo" className="h-11 sm:h-12 w-auto object-contain" src="/assets/logo.png" />
           </Link>
           <nav id="site-nav" className="hidden lg:flex items-center font-semibold text-[15px] text-ink">
             <NavLink className={linkClass} to="/" end>Home</NavLink>
@@ -161,7 +161,7 @@ export default function Layout() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10">
           <div>
             <div className="inline-block bg-white rounded-2xl px-4 py-3">
-              <img alt="FWSTC Logo" className="h-11 w-auto" src="/media/logo.png" />
+              <img alt="FWSTC Logo" className="h-11 w-auto" src="/assets/logo.png" />
             </div>
             <p className="mt-5 leading-relaxed">To provide world class training to all aspiring aviation enthusiasts that consistently meets the expectations in the airline and service industry.</p>
             <div className="mt-6 flex gap-3">
@@ -195,7 +195,7 @@ export default function Layout() {
         {wa && (
           <div className="w-72 bg-white rounded-2xl shadow-2xl overflow-hidden">
             <div className="bg-[#075E54] text-white p-4 flex items-center gap-3">
-              <img alt="" className="w-10 h-10 rounded-full bg-white p-1" src="https://fwstc.in/wp-content/uploads/2026/08/robot.png" />
+              <img alt="" className="w-10 h-10 rounded-full bg-white p-1" src="/assets/robot.png" />
               <div>
                 <div className="font-bold text-sm">Admission Counselor</div>
                 <div className="text-xs text-white/80 flex items-center gap-1"><span className="w-2 h-2 rounded-full bg-green-400" />Online</div>
@@ -211,7 +211,7 @@ export default function Layout() {
         <div className="flex items-center gap-3">
           <button aria-label="Back to top" className={`w-12 h-12 rounded-full bg-ink text-white grid place-items-center shadow-xl transition hover:bg-brand ${showTop ? "" : "opacity-0 pointer-events-none"}`} onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} type="button">↑</button>
           <button aria-label="WhatsApp" className="w-16 h-16 rounded-full bg-[#25D366] grid place-items-center shadow-2xl" onClick={() => setWa((v) => !v)} type="button">
-            <img alt="WhatsApp" className="w-9 h-9" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" />
+            <img alt="WhatsApp" className="w-9 h-9" src="/assets/whatsapp.svg" />
           </button>
         </div>
       </div>

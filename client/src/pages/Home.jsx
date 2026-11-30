@@ -8,14 +8,14 @@ export default function Home() {
     <>
       <PageTitle title="Home" />
       <section aria-label="Flywings group services" className="w-full bg-slate-950 overflow-hidden">
-        <img alt="Flywings Simulators: SEP Training, MRO, Drone Training, Flight Training and Aviation and Hospitality Training" className="block w-full h-auto object-contain" src="/media/hero.png" />
+        <img alt="Flywings Simulators: SEP Training, MRO, Drone Training, Flight Training and Aviation and Hospitality Training" className="block w-full h-auto object-contain" src="/assets/hero.png" />
       </section>
       <section className="relative overflow-hidden bg-slate-950 text-white py-16 sm:py-24">
         <div className="absolute inset-0 opacity-30" style={{ background: "radial-gradient(circle at 15% 20%, #dc2626 0, transparent 35%), radial-gradient(circle at 90% 80%, #2563eb 0, transparent 32%)" }} />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div>
             <div className="mb-6 flex justify-center lg:justify-start">
-              <img alt="Flywings FTO logo" className="w-full max-w-[340px] sm:max-w-[420px] h-auto object-contain drop-shadow-2xl" src="/media/fto-logo.png" />
+              <img alt="Flywings FTO logo" className="w-full max-w-[340px] sm:max-w-[420px] h-auto object-contain drop-shadow-2xl" src="/assets/fto-logo.png" />
             </div>
             <p className="text-red-400 font-bold tracking-[.25em] uppercase text-xs sm:text-sm">A New Journey Is About to Take Flight</p>
             <h2 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">Your Dream Has <span className="text-red-500">Wings.</span></h2>
@@ -29,7 +29,7 @@ export default function Home() {
           </div>
           <div className="rounded-2xl border border-white/15 bg-white/5 p-2 sm:p-3 shadow-2xl">
             <video aria-label="Flywings FTO coming soon teaser video" className="w-full aspect-video object-cover rounded-xl bg-black" controls playsInline preload="metadata">
-              <source src="/media/fto.mp4" type="video/mp4" />
+              <source src="/assets/fto.mp4" type="video/mp4" />
             </video>
             <div className="flex items-center justify-between gap-3 px-2 py-3">
               <span className="font-bold">FLYWINGS FTO</span>

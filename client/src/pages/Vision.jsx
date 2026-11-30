@@ -45,8 +45,8 @@ export default function Vision() {
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <img alt="Cabin crew trainee at Flywings" className="rounded-3xl h-72 w-full object-cover shadow-xl" src="https://fwstc.in/wp-content/uploads/2026/05/1.webp" />
-            <img alt="Ground staff trainee" className="rounded-3xl h-72 w-full object-cover shadow-xl mt-12" src="https://fwstc.in/wp-content/uploads/2026/05/WhatsApp-Image-2025-11-26-at-5.20.06-PM.webp" />
+            <img alt="Cabin crew trainee at Flywings" className="rounded-3xl h-72 w-full object-cover shadow-xl" src="/assets/1.webp" />
+            <img alt="Ground staff trainee" className="rounded-3xl h-72 w-full object-cover shadow-xl mt-12" src="/assets/WhatsApp-Image-2025-11-26-at-5.20.06-PM.webp" />
           </div>
         </div>
       </section>

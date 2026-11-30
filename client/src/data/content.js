@@ -11,45 +11,45 @@ export const socials = [
 ];
 
 export const partnerLogos = [
-  "https://fwstc.in/wp-content/uploads/2026/05/indigi.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/air-india.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/e6cabf21-f648-4f1a-93d4-fc0471a2890e-removebg-preview.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/Akasa_Air_logo.svg_-2048x343-1.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/aaallogo.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/SpiceJet_logo.svg-2048x743-1.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/Encalm-Logo-Primary.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/fly.webp",
-  "https://fwstc.in/wp-content/uploads/2025/11/logo-1.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/56e8f1d6-6082-444c-a556-a84db2b09215-removebg-preview.webp",
-  "https://fwstc.in/wp-content/uploads/2026/05/BG-logo.webp",
+  "/assets/indigi.webp",
+  "/assets/air-india.webp",
+  "/assets/e6cabf21-f648-4f1a-93d4-fc0471a2890e-removebg-preview.webp",
+  "/assets/Akasa_Air_logo.svg_-2048x343-1.webp",
+  "/assets/aaallogo.webp",
+  "/assets/SpiceJet_logo.svg-2048x743-1.webp",
+  "/assets/Encalm-Logo-Primary.webp",
+  "/assets/fly.webp",
+  "/assets/logo-1.webp",
+  "/assets/56e8f1d6-6082-444c-a556-a84db2b09215-removebg-preview.webp",
+  "/assets/BG-logo.webp",
 ];
 
 export const courses = [
   {
     title: "Cabin Crew Training",
     tag: "Most Popular",
-    img: "https://fwstc.in/wp-content/uploads/2026/05/1.webp",
+    img: "/assets/1.webp",
     desc: "Develop the communication, grooming, safety awareness and passenger-handling skills needed to pursue a career as cabin crew.",
     link: "https://fwstc.in/air-hostess-training-institute-in-gurugram/",
   },
   {
     title: "Ground Staff Training",
     tag: "Airport Ops",
-    img: "https://fwstc.in/wp-content/uploads/2026/05/WhatsApp-Image-2025-11-26-at-5.20.06-PM.webp",
+    img: "/assets/WhatsApp-Image-2025-11-26-at-5.20.06-PM.webp",
     desc: "Learn airport operations, passenger handling, check-in and boarding procedures, communication and professional service skills.",
     link: "https://fwstc.in/ground-staff-course-in-gurgaon/",
   },
   {
     title: "Hospitality Training",
     tag: "Service",
-    img: "https://fwstc.in/wp-content/uploads/2026/05/WhatsApp-Image-2025-12-05-at-12.50.49.webp",
+    img: "/assets/WhatsApp-Image-2025-12-05-at-12.50.49.webp",
     desc: "Build professional hospitality, communication and service skills for careers across aviation, travel and customer-facing industries.",
     link: "https://fwstc.in/hospitality-management-course-in-gurgaon/",
   },
   {
     title: "Customer Service Training",
     tag: "Soft Skills",
-    img: "https://fwstc.in/wp-content/uploads/2026/05/WhatsApp-Image-2025-11-26-at-12.48.42-PM.webp",
+    img: "/assets/WhatsApp-Image-2025-11-26-at-12.48.42-PM.webp",
     desc: "Develop communication, problem-solving and customer-handling skills for aviation, hospitality and other service-driven careers.",
     link: "https://fwstc.in/customer-service-training-in-gurgaon/",
   },
@@ -90,7 +90,7 @@ export const testimonialFiles = [
   "Screenshot-2025-11-26-at-12.49.41-PM.png",
   "WhatsApp-Image-2025-11-26-at-5.24.17-PM-2.jpeg",
   "WhatsApp-Image-2025-11-26-at-5.24.18-PM.jpeg",
-].map((file) => `https://fwstc.in/wp-content/uploads/2025/11/${file}`);
+].map((file) => `/assets/${file}`);
 
 export const faqs = [
   {
@@ -178,10 +178,10 @@ export const board = [
 ];
 
 export const galleryCards = [
-  { src: "https://fwstc.in/wp-content/uploads/2026/05/1.webp", kicker: "Practical learning", title: "Train with confidence", fit: "cover" },
-  { src: "https://fwstc.in/wp-content/uploads/2026/05/indigi.webp", kicker: "Industry connections", title: "Aviation opportunities", fit: "contain" },
-  { src: "https://fwstc.in/wp-content/uploads/2026/05/air-india.webp", kicker: "Career pathways", title: "Your aviation future", fit: "contain" },
-  { src: "https://fwstc.in/wp-content/uploads/2026/05/e6cabf21-f648-4f1a-93d4-fc0471a2890e-removebg-preview.webp", kicker: "Professional standards", title: "Learn for the industry", fit: "contain" },
+  { src: "/assets/1.webp", kicker: "Practical learning", title: "Train with confidence", fit: "cover" },
+  { src: "/assets/indigi.webp", kicker: "Industry connections", title: "Aviation opportunities", fit: "contain" },
+  { src: "/assets/air-india.webp", kicker: "Career pathways", title: "Your aviation future", fit: "contain" },
+  { src: "/assets/e6cabf21-f648-4f1a-93d4-fc0471a2890e-removebg-preview.webp", kicker: "Professional standards", title: "Learn for the industry", fit: "contain" },
 ];
 
 export const paths = [

@@ -20,7 +20,7 @@ export default function Gallery() {
             </Link>
           </div>
           <button className="relative block w-full aspect-video rounded-3xl overflow-hidden" onClick={() => setOpen(true)} type="button">
-            <img alt="FWSTC Video" className="w-full h-full object-cover" src="https://img.youtube.com/vi/FxnDyUOmW5w/hqdefault.jpg" />
+            <img alt="FWSTC Video" className="w-full h-full object-cover" src="/assets/fwstc-video.jpg" />
             <span className="absolute bottom-4 left-4 bg-white/15 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold">▶ Watch FWSTC Training</span>
           </button>
         </div>
