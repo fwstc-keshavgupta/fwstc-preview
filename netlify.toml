@@ -1,0 +1,18 @@
+[build]
+  # The Vite + React app (and its package-lock.json) lives in client/,
+  # so build from there. The command installs dependencies from the lockfile
+  # first so the build also works when no separate install step runs.
+  base = "client"
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 6 and Tailwind CSS 4 require Node 20+.
+  NODE_VERSION = "22"
+
+# Client-side routing (React Router BrowserRouter): serve index.html for
+# deep links such as /about so they don't 404 on refresh or direct visits.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
