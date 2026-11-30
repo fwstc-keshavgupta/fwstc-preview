@@ -177,6 +177,9 @@ export default function Layout() {
             <ul className="space-y-4 text-sm">
               <li><span className="text-white font-semibold block">Gurgaon, Haryana</span>Ground Floor, Killa No. 13, Begampur Khatola, Sector 35, Gurgaon, Haryana, India, 122001.</li>
               <li><span className="text-white font-semibold block">Dwarka, Delhi</span>Plot Number 55, Parmanand Colony, Sector 12B, Dwarka, Delhi, 110078</li>
+              <li>
+                <a className="text-white font-semibold hover:text-brand" href="https://mail.google.com/mail/?view=cm&fs=1&to=HR@fwstc.in&su=Career%20Enquiry" target="_blank" rel="noreferrer">Careers</a>
+              </li>
             </ul>
           </div>
         </div>
